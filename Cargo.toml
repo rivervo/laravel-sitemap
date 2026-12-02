@@ -1,0 +1,19 @@
+[package]
+name = "laravel-sitemap"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+description = "Create sitemaps and sitemap indexes in Laravel Rust: a port of spatie/laravel-sitemap."
+repository = "https://github.com/rivervo/laravel-sitemap"
+readme = "README.md"
+keywords = ["laravel", "sitemap", "seo", "xml", "sitemap-index"]
+categories = ["web-programming"]
+include = ["src/**", "Cargo.toml", "README.md", "LICENSE.md", "rustfmt.toml"]
+
+[dependencies]
+laravel-rust = { version = "0.1.4", default-features = false }
+thiserror = "2"
+
+[dev-dependencies]
+laravel-rust = { version = "0.1.4", default-features = false }

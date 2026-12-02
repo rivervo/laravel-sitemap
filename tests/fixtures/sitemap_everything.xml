@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+    <url>
+    <loc>http://localhost/all</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="http://localhost/tous" />
+    <lastmod>2016-01-01T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+    <image:loc>http://localhost/i.png</image:loc>
+    <image:caption>c</image:caption>
+</image:image>
+    <video:video>
+    <video:thumbnail_loc>/t.jpg</video:thumbnail_loc>
+    <video:title>T</video:title>
+    <video:description>D</video:description>
+    <video:content_loc>/c.mp4</video:content_loc>
+</video:video>
+    <news:news>
+    <news:publication>
+        <news:name>N</news:name>
+        <news:language>en</news:language>
+    </news:publication>
+    <news:title>T</news:title>
+    <news:publication_date>2016-01-01T00:00:00+00:00</news:publication_date>
+</news:news></url>
+    <url>
+    <loc>http://localhost/second</loc>
+            </url>
+</urlset>
