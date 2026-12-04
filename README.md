@@ -23,7 +23,7 @@ Sitemap::create()
 - [Stylesheets](#stylesheets)
 - [Sorting and looking up URLs](#sorting-and-looking-up-urls)
 - [Sitemap indexes](#sitemap-indexes)
-- [Not yet ported (planned for 0.2)](#not-yet-ported-planned-for-02)
+- [Not yet ported (planned for a later release)](#not-yet-ported-planned-for-a-later-release)
 - [Differences from the PHP package](#differences-from-the-php-package)
 - [Testing](#testing)
 - [License](#license)
@@ -36,7 +36,7 @@ Add the crate to your application:
 cargo add laravel-sitemap
 ```
 
-Version 0.1 has no service provider, configuration, or migrations to register: the PHP package's configuration only serves the crawler, which isn't ported yet (see [Not yet ported](#not-yet-ported-planned-for-02)). Relative URLs become absolute with `laravel::url::to`, so set `APP_URL` for sitemaps built outside a request, such as in a console command or a scheduled task:
+This version has no service provider, configuration, or migrations to register: the PHP package's configuration only serves the crawler, which isn't ported yet (see [Not yet ported](#not-yet-ported-planned-for-a-later-release)). Relative URLs become absolute with `laravel::url::to`, so set `APP_URL` for sitemaps built outside a request, such as in a console command or a scheduled task:
 
 ```ini
 APP_URL=https://example.com
@@ -183,7 +183,7 @@ SitemapIndex::create()
 
 An entry added as a string is last modified now. `has_sitemap`, `get_sitemap`, `write_to_disk`, and `to_response` work as on a sitemap.
 
-## Not yet ported (planned for 0.2)
+## Not yet ported (planned for a later release)
 
 - **Generating a sitemap by crawling a site**: `SitemapGenerator::create($url)` with `should_crawl`, `has_crawled`, `set_concurrency`, `set_maximum_crawl_count`, `max_tags_per_sitemap`, `configure_crawler`, grouping a crawl into several sitemaps with `write_to_file(closure)` and `sitemap_index_path`, robots.txt handling, crawl profiles (`config('sitemap.crawl_profile')`), and the `sitemap` configuration (`guzzle_options`, `crawl_profile`). It needs a port of spatie/crawler.
 - **Executing JavaScript while crawling** (`execute_javascript`, `chrome_binary_path`): it needs a headless Chrome, as Browsershot does in PHP.
