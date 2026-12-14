@@ -1,0 +1,13 @@
+{
+  "ports": "spatie/laravel-sitemap",
+  "parity": "partial",
+  "missing": [
+    "Generating a sitemap by crawling a site (SitemapGenerator)",
+    "Crawler options: shouldCrawl, hasCrawled, concurrency, maximum crawl count, configureCrawler",
+    "Splitting a crawl into several sitemaps with a sitemap index (maxTagsPerSitemap)",
+    "robots.txt handling and crawl profiles while crawling",
+    "Executing JavaScript while crawling",
+    "Publishable, overridable sitemap views",
+    "File visibility argument in writeToDisk"
+  ]
+}
